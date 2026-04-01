@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/trading-simulator/static/css/main.e6c13ad2.css",
+    "main.js": "/trading-simulator/static/js/main.02a816f8.js",
+    "static/js/453.7b29d7ed.chunk.js": "/trading-simulator/static/js/453.7b29d7ed.chunk.js",
+    "index.html": "/trading-simulator/index.html",
+    "main.e6c13ad2.css.map": "/trading-simulator/static/css/main.e6c13ad2.css.map",
+    "main.02a816f8.js.map": "/trading-simulator/static/js/main.02a816f8.js.map",
+    "453.7b29d7ed.chunk.js.map": "/trading-simulator/static/js/453.7b29d7ed.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.02a816f8.js"
+  ]
+}
